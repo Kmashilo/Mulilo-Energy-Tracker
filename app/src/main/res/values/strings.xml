@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">ITMBA Assignment</string>
+    <string name="tv_title">Mulilo Energy Calc</string>
+    <string name="tv_welcome">Ready to track your power?</string>
+    <string name="btn_start">Get Started</string>
+    <string name="btn_exit">Exit</string>
+    <string name="hint_appliance_name">Appliance Name</string>
+    <string name="hint_power_rating">Power Rating (Watts)</string>
+    <string name="hint_daily_hours">Daily Usage Hours</string>
+    <string name="hint_tariff">Electricity Tariff (R/kWh)</string>
+    <string name="btn_calculate_save">Save &amp; Calculate</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_history">View History</string>
+
+    <string-array name="appliance_categories">
+        <item>Lighting</item>
+        <item>Kitchen</item>
+        <item>Laundry</item>
+        <item>Heating &amp; Cooling</item>
+        <item>Entertainment</item>
+        <item>Other</item>
+    </string-array>
+
+    <string name="label_appliance_name">Appliance Name: %1$s</string>
+    <string name="label_daily_consumption">Daily Consumption: %1$.2f kWh</string>
+    <string name="label_monthly_consumption">Monthly Consumption: %1$.2f kWh</string>
+    <string name="label_monthly_cost">Monthly Cost: R %1$.2f</string>
+    <string name="label_energy_rating">My Rating: %1$s</string>
+    <string name="label_recommendation">Recommendation: %1$s</string>
+    <string name="btn_calculate_again">Calculate Again</string>
+
+    <string name="title_history">Calculation History</string>
+    <string name="empty_history">No history found.</string>
+</resources>
